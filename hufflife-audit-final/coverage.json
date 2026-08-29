@@ -1,0 +1,974 @@
+{
+  "generated_at": "2026-08-27T20:32:15.152414+00:00",
+  "start_url": "https://hufflife.com.br/",
+  "root_host": "hufflife.com.br",
+  "robots": {
+    "state": "loaded",
+    "reason": "loaded 5 lines",
+    "sitemaps": [
+      "https://hufflife.com.br/sitemap_index.xml"
+    ]
+  },
+  "sitemap_records": [
+    {
+      "url": "https://hufflife.com.br/sitemap_index.xml",
+      "status": "loaded",
+      "http_status": 200,
+      "loc_count": 1,
+      "is_index": true
+    },
+    {
+      "url": "https://hufflife.com.br/sitemap.xml",
+      "status": "loaded",
+      "http_status": 200,
+      "loc_count": 1,
+      "is_index": true
+    },
+    {
+      "url": "https://hufflife.com.br/page-sitemap.xml",
+      "status": "loaded",
+      "http_status": 200,
+      "loc_count": 726,
+      "is_index": false
+    }
+  ],
+  "summary": {
+    "discovered": 72,
+    "visited": 12,
+    "blocked_robots": 0,
+    "errors": 0,
+    "not_visited": 0,
+    "non_html": 60,
+    "possible_javascript_shells": 0
+  },
+  "urls": [
+    {
+      "url": "https://hufflife.com.br/",
+      "depth": 0,
+      "sources": [
+        "start_url",
+        "sitemap:https://hufflife.com.br/page-sitemap.xml",
+        "https://hufflife.com.br/",
+        "https://hufflife.com.br/politica-de-privacidade",
+        "https://hufflife.com.br/atendimento-lgpd"
+      ],
+      "status": "visited",
+      "http_status": 200,
+      "final_url": "https://hufflife.com.br/",
+      "bytes": 291228,
+      "title": "Huff Life - Clínica de Estética e Emagrecimento",
+      "canonical": "https://hufflife.com.br/",
+      "possible_javascript_shell": false
+    },
+    {
+      "url": "https://hufflife.com.br/wp-content/uploads/2024/01/Combo-Cuidado-Especial-4-em-1-1.png",
+      "depth": 0,
+      "sources": [
+        "sitemap:https://hufflife.com.br/page-sitemap.xml"
+      ],
+      "status": "non_html",
+      "http_status": 200,
+      "final_url": "https://hufflife.com.br/wp-content/uploads/2024/01/Combo-Cuidado-Especial-4-em-1-1.png",
+      "bytes": 62998,
+      "content_type": "image/png"
+    },
+    {
+      "url": "https://hufflife.com.br/wp-content/uploads/2024/01/banner-01-atual.png",
+      "depth": 0,
+      "sources": [
+        "sitemap:https://hufflife.com.br/page-sitemap.xml"
+      ],
+      "status": "non_html",
+      "http_status": 200,
+      "final_url": "https://hufflife.com.br/wp-content/uploads/2024/01/banner-01-atual.png",
+      "bytes": 103681,
+      "content_type": "image/png"
+    },
+    {
+      "url": "https://hufflife.com.br/wp-content/uploads/2024/01/banner-02-atual.png",
+      "depth": 0,
+      "sources": [
+        "sitemap:https://hufflife.com.br/page-sitemap.xml"
+      ],
+      "status": "non_html",
+      "http_status": 200,
+      "final_url": "https://hufflife.com.br/wp-content/uploads/2024/01/banner-02-atual.png",
+      "bytes": 110700,
+      "content_type": "image/png"
+    },
+    {
+      "url": "https://hufflife.com.br/wp-content/uploads/2024/01/banner-03-atual.png",
+      "depth": 0,
+      "sources": [
+        "sitemap:https://hufflife.com.br/page-sitemap.xml"
+      ],
+      "status": "non_html",
+      "http_status": 200,
+      "final_url": "https://hufflife.com.br/wp-content/uploads/2024/01/banner-03-atual.png",
+      "bytes": 100538,
+      "content_type": "image/png"
+    },
+    {
+      "url": "https://hufflife.com.br/wp-content/uploads/2024/01/icone-menor-preco-brasil.png",
+      "depth": 0,
+      "sources": [
+        "sitemap:https://hufflife.com.br/page-sitemap.xml"
+      ],
+      "status": "non_html",
+      "http_status": 200,
+      "final_url": "https://hufflife.com.br/wp-content/uploads/2024/01/icone-menor-preco-brasil.png",
+      "bytes": 26971,
+      "content_type": "image/png"
+    },
+    {
+      "url": "https://hufflife.com.br/wp-content/uploads/2024/01/Criolipolise-Plus-congele-e-elimine-as-gorduras-1.jpeg",
+      "depth": 0,
+      "sources": [
+        "sitemap:https://hufflife.com.br/page-sitemap.xml"
+      ],
+      "status": "non_html",
+      "http_status": 200,
+      "final_url": "https://hufflife.com.br/wp-content/uploads/2024/01/Criolipolise-Plus-congele-e-elimine-as-gorduras-1.jpeg",
+      "bytes": 56260,
+      "content_type": "image/jpeg"
+    },
+    {
+      "url": "https://hufflife.com.br/wp-content/uploads/2025/09/Preenchimento-Labial-Facial-Huff-Life.jpg",
+      "depth": 0,
+      "sources": [
+        "sitemap:https://hufflife.com.br/page-sitemap.xml"
+      ],
+      "status": "non_html",
+      "http_status": 200,
+      "final_url": "https://hufflife.com.br/wp-content/uploads/2025/09/Preenchimento-Labial-Facial-Huff-Life.jpg",
+      "bytes": 121123,
+      "content_type": "image/jpeg"
+    },
+    {
+      "url": "https://hufflife.com.br/wp-content/uploads/2024/01/Harmonizacao-Total-da-Face-1.jpeg",
+      "depth": 0,
+      "sources": [
+        "sitemap:https://hufflife.com.br/page-sitemap.xml"
+      ],
+      "status": "non_html",
+      "http_status": 200,
+      "final_url": "https://hufflife.com.br/wp-content/uploads/2024/01/Harmonizacao-Total-da-Face-1.jpeg",
+      "bytes": 39843,
+      "content_type": "image/jpeg"
+    },
+    {
+      "url": "https://hufflife.com.br/wp-content/uploads/2024/01/Toxina-Botulinica-s-1.jpeg",
+      "depth": 0,
+      "sources": [
+        "sitemap:https://hufflife.com.br/page-sitemap.xml"
+      ],
+      "status": "non_html",
+      "http_status": 200,
+      "final_url": "https://hufflife.com.br/wp-content/uploads/2024/01/Toxina-Botulinica-s-1.jpeg",
+      "bytes": 30579,
+      "content_type": "image/jpeg"
+    },
+    {
+      "url": "https://hufflife.com.br/wp-content/uploads/2023/02/favicon-512%C3%97512-oficial.png",
+      "depth": 0,
+      "sources": [
+        "sitemap:https://hufflife.com.br/page-sitemap.xml"
+      ],
+      "status": "non_html",
+      "http_status": 200,
+      "final_url": "https://hufflife.com.br/wp-content/uploads/2023/02/favicon-512%C3%97512-oficial.png",
+      "bytes": 67289,
+      "content_type": "image/png"
+    },
+    {
+      "url": "https://hufflife.com.br/wp-content/uploads/2025/09/botox-3-regioes-bioestimulador-clinica-huff-life.jpg",
+      "depth": 0,
+      "sources": [
+        "sitemap:https://hufflife.com.br/page-sitemap.xml"
+      ],
+      "status": "non_html",
+      "http_status": 200,
+      "final_url": "https://hufflife.com.br/wp-content/uploads/2025/09/botox-3-regioes-bioestimulador-clinica-huff-life.jpg",
+      "bytes": 58096,
+      "content_type": "image/jpeg"
+    },
+    {
+      "url": "https://hufflife.com.br/wp-content/uploads/2024/01/Bioestimulador-Colageno-tratamento-para-tratar-flacidez-facial-ou-corporal-1.jpeg",
+      "depth": 0,
+      "sources": [
+        "sitemap:https://hufflife.com.br/page-sitemap.xml"
+      ],
+      "status": "non_html",
+      "http_status": 200,
+      "final_url": "https://hufflife.com.br/wp-content/uploads/2024/01/Bioestimulador-Colageno-tratamento-para-tratar-flacidez-facial-ou-corporal-1.jpeg",
+      "bytes": 38571,
+      "content_type": "image/jpeg"
+    },
+    {
+      "url": "https://hufflife.com.br/wp-content/uploads/2024/01/Bioestimulador-Colageno-com-longa-duracao-por-2-anos-ou-1.jpeg",
+      "depth": 0,
+      "sources": [
+        "sitemap:https://hufflife.com.br/page-sitemap.xml"
+      ],
+      "status": "non_html",
+      "http_status": 200,
+      "final_url": "https://hufflife.com.br/wp-content/uploads/2024/01/Bioestimulador-Colageno-com-longa-duracao-por-2-anos-ou-1.jpeg",
+      "bytes": 39771,
+      "content_type": "image/jpeg"
+    },
+    {
+      "url": "https://hufflife.com.br/wp-content/uploads/2024/01/Bioestimulador-Colageno-producao-de-banco-de-colageno-1.jpeg",
+      "depth": 0,
+      "sources": [
+        "sitemap:https://hufflife.com.br/page-sitemap.xml"
+      ],
+      "status": "non_html",
+      "http_status": 200,
+      "final_url": "https://hufflife.com.br/wp-content/uploads/2024/01/Bioestimulador-Colageno-producao-de-banco-de-colageno-1.jpeg",
+      "bytes": 37835,
+      "content_type": "image/jpeg"
+    },
+    {
+      "url": "https://hufflife.com.br/wp-content/uploads/2025/09/Ultrformer-3-Huff-Life.jpg",
+      "depth": 0,
+      "sources": [
+        "sitemap:https://hufflife.com.br/page-sitemap.xml"
+      ],
+      "status": "non_html",
+      "http_status": 200,
+      "final_url": "https://hufflife.com.br/wp-content/uploads/2025/09/Ultrformer-3-Huff-Life.jpg",
+      "bytes": 52249,
+      "content_type": "image/jpeg"
+    },
+    {
+      "url": "https://hufflife.com.br/wp-content/uploads/elementor/thumbs/preenchimento-bigode-qipek14aelu89gc9b5zbuv9fjn2xv5ot2mqgcy5p9o.jpg",
+      "depth": 0,
+      "sources": [
+        "sitemap:https://hufflife.com.br/page-sitemap.xml"
+      ],
+      "status": "non_html",
+      "http_status": 200,
+      "final_url": "https://hufflife.com.br/wp-content/uploads/elementor/thumbs/preenchimento-bigode-qipek14aelu89gc9b5zbuv9fjn2xv5ot2mqgcy5p9o.jpg",
+      "bytes": 25314,
+      "content_type": "image/jpeg"
+    },
+    {
+      "url": "https://hufflife.com.br/wp-content/uploads/elementor/thumbs/preenchimento-mento-qipentevxl0t0wua7aw8eev9oif5v9pvxdbuy2jm7g.jpg",
+      "depth": 0,
+      "sources": [
+        "sitemap:https://hufflife.com.br/page-sitemap.xml"
+      ],
+      "status": "non_html",
+      "http_status": 200,
+      "final_url": "https://hufflife.com.br/wp-content/uploads/elementor/thumbs/preenchimento-mento-qipentevxl0t0wua7aw8eev9oif5v9pvxdbuy2jm7g.jpg",
+      "bytes": 23735,
+      "content_type": "image/jpeg"
+    },
+    {
+      "url": "https://hufflife.com.br/wp-content/uploads/elementor/thumbs/preenchimento-queixo-qipeo8gayxle6o8frhe9ib2n6od1afdlbfrmmhxbfw.jpg",
+      "depth": 0,
+      "sources": [
+        "sitemap:https://hufflife.com.br/page-sitemap.xml"
+      ],
+      "status": "non_html",
+      "http_status": 200,
+      "final_url": "https://hufflife.com.br/wp-content/uploads/elementor/thumbs/preenchimento-queixo-qipeo8gayxle6o8frhe9ib2n6od1afdlbfrmmhxbfw.jpg",
+      "bytes": 20050,
+      "content_type": "image/jpeg"
+    },
+    {
+      "url": "https://hufflife.com.br/wp-content/uploads/elementor/thumbs/preenchimentolabialmento-qipep4etfat55ey0kv7kv30bdrzik4wgrty4xwlxkc.jpg",
+      "depth": 0,
+      "sources": [
+        "sitemap:https://hufflife.com.br/page-sitemap.xml"
+      ],
+      "status": "non_html",
+      "http_status": 200,
+      "final_url": "https://hufflife.com.br/wp-content/uploads/elementor/thumbs/preenchimentolabialmento-qipep4etfat55ey0kv7kv30bdrzik4wgrty4xwlxkc.jpg",
+      "bytes": 24329,
+      "content_type": "image/jpeg"
+    },
+    {
+      "url": "https://hufflife.com.br/wp-content/uploads/elementor/thumbs/preenchimentomandibula-qipepm9r15hla082okxhogi2o3jhmdvd6acd25vga4.jpg",
+      "depth": 0,
+      "sources": [
+        "sitemap:https://hufflife.com.br/page-sitemap.xml"
+      ],
+      "status": "non_html",
+      "http_status": 200,
+      "final_url": "https://hufflife.com.br/wp-content/uploads/elementor/thumbs/preenchimentomandibula-qipepm9r15hla082okxhogi2o3jhmdvd6acd25vga4.jpg",
+      "bytes": 25764,
+      "content_type": "image/jpeg"
+    },
+    {
+      "url": "https://hufflife.com.br/wp-content/uploads/elementor/thumbs/resultado-antes-e-depois-1-qiw3uyxxx3ls5o2qon61z8zagk9g198j2znda7y2p8.jpeg",
+      "depth": 0,
+      "sources": [
+        "sitemap:https://hufflife.com.br/page-sitemap.xml"
+      ],
+      "status": "non_html",
+      "http_status": 200,
+      "final_url": "https://hufflife.com.br/wp-content/uploads/elementor/thumbs/resultado-antes-e-depois-1-qiw3uyxxx3ls5o2qon61z8zagk9g198j2znda7y2p8.jpeg",
+      "bytes": 22626,
+      "content_type": "image/jpeg"
+    },
+    {
+      "url": "https://hufflife.com.br/wp-content/uploads/elementor/thumbs/resultado-antes-e-depois-2-qiw3x9nqmir0jcql9mx82o3uqgxqumcwqd23ikjfho.jpeg",
+      "depth": 0,
+      "sources": [
+        "sitemap:https://hufflife.com.br/page-sitemap.xml"
+      ],
+      "status": "non_html",
+      "http_status": 200,
+      "final_url": "https://hufflife.com.br/wp-content/uploads/elementor/thumbs/resultado-antes-e-depois-2-qiw3x9nqmir0jcql9mx82o3uqgxqumcwqd23ikjfho.jpeg",
+      "bytes": 25907,
+      "content_type": "image/jpeg"
+    },
+    {
+      "url": "https://hufflife.com.br/wp-content/uploads/elementor/thumbs/resultado-antes-e-depois-3-qiw3zvnllyboscy20rjx00dy502g8cq2faani8o27g.jpeg",
+      "depth": 0,
+      "sources": [
+        "sitemap:https://hufflife.com.br/page-sitemap.xml"
+      ],
+      "status": "non_html",
+      "http_status": 200,
+      "final_url": "https://hufflife.com.br/wp-content/uploads/elementor/thumbs/resultado-antes-e-depois-3-qiw3zvnllyboscy20rjx00dy502g8cq2faani8o27g.jpeg",
+      "bytes": 19818,
+      "content_type": "image/jpeg"
+    },
+    {
+      "url": "https://hufflife.com.br/wp-content/uploads/elementor/thumbs/resultado-antes-e-depois-4-qiw48fynvm1qkgi80gtjpul4zduud2q0xo9wwzyxik.jpeg",
+      "depth": 0,
+      "sources": [
+        "sitemap:https://hufflife.com.br/page-sitemap.xml"
+      ],
+      "status": "non_html",
+      "http_status": 200,
+      "final_url": "https://hufflife.com.br/wp-content/uploads/elementor/thumbs/resultado-antes-e-depois-4-qiw48fynvm1qkgi80gtjpul4zduud2q0xo9wwzyxik.jpeg",
+      "bytes": 21676,
+      "content_type": "image/jpeg"
+    },
+    {
+      "url": "https://hufflife.com.br/wp-content/uploads/elementor/thumbs/resultado-antes-e-depois-5-qiw4ca4xs9avz4xilmjpedpwb0xsskykgo6agoa23w.jpeg",
+      "depth": 0,
+      "sources": [
+        "sitemap:https://hufflife.com.br/page-sitemap.xml"
+      ],
+      "status": "non_html",
+      "http_status": 200,
+      "final_url": "https://hufflife.com.br/wp-content/uploads/elementor/thumbs/resultado-antes-e-depois-5-qiw4ca4xs9avz4xilmjpedpwb0xsskykgo6agoa23w.jpeg",
+      "bytes": 19615,
+      "content_type": "image/jpeg"
+    },
+    {
+      "url": "https://hufflife.com.br/wp-content/uploads/elementor/thumbs/resultado-antes-e-depois-6-qiw4fq7mue0qjnxah46gjieqpvy90mn4xqadt763ak.jpeg",
+      "depth": 0,
+      "sources": [
+        "sitemap:https://hufflife.com.br/page-sitemap.xml"
+      ],
+      "status": "non_html",
+      "http_status": 200,
+      "final_url": "https://hufflife.com.br/wp-content/uploads/elementor/thumbs/resultado-antes-e-depois-6-qiw4fq7mue0qjnxah46gjieqpvy90mn4xqadt763ak.jpeg",
+      "bytes": 22179,
+      "content_type": "image/jpeg"
+    },
+    {
+      "url": "https://hufflife.com.br/wp-content/uploads/elementor/thumbs/resultado-antes-e-depois-7-qiw4iyrmdugajb7zkik74ozwdnzrj3hupr6lbid9v0.jpeg",
+      "depth": 0,
+      "sources": [
+        "sitemap:https://hufflife.com.br/page-sitemap.xml"
+      ],
+      "status": "non_html",
+      "http_status": 200,
+      "final_url": "https://hufflife.com.br/wp-content/uploads/elementor/thumbs/resultado-antes-e-depois-7-qiw4iyrmdugajb7zkik74ozwdnzrj3hupr6lbid9v0.jpeg",
+      "bytes": 33128,
+      "content_type": "image/jpeg"
+    },
+    {
+      "url": "https://hufflife.com.br/wp-content/uploads/elementor/thumbs/resultado-antes-e-depois-8-qiw4ms023no5mdonb5vq8qd73x7cqwmnwmfhdwpsmk.jpeg",
+      "depth": 0,
+      "sources": [
+        "sitemap:https://hufflife.com.br/page-sitemap.xml"
+      ],
+      "status": "non_html",
+      "http_status": 200,
+      "final_url": "https://hufflife.com.br/wp-content/uploads/elementor/thumbs/resultado-antes-e-depois-8-qiw4ms023no5mdonb5vq8qd73x7cqwmnwmfhdwpsmk.jpeg",
+      "bytes": 16777,
+      "content_type": "image/jpeg"
+    },
+    {
+      "url": "https://hufflife.com.br/wp-content/uploads/elementor/thumbs/resultado-antes-e-depois-9-qiw4qjctfstg2881cse07s7kneo7jbk0f8dehr53qk.jpeg",
+      "depth": 0,
+      "sources": [
+        "sitemap:https://hufflife.com.br/page-sitemap.xml"
+      ],
+      "status": "non_html",
+      "http_status": 200,
+      "final_url": "https://hufflife.com.br/wp-content/uploads/elementor/thumbs/resultado-antes-e-depois-9-qiw4qjctfstg2881cse07s7kneo7jbk0f8dehr53qk.jpeg",
+      "bytes": 21256,
+      "content_type": "image/jpeg"
+    },
+    {
+      "url": "https://hufflife.com.br/wp-content/uploads/2024/01/depoimento-victoria-cabeda.png",
+      "depth": 0,
+      "sources": [
+        "sitemap:https://hufflife.com.br/page-sitemap.xml"
+      ],
+      "status": "non_html",
+      "http_status": 200,
+      "final_url": "https://hufflife.com.br/wp-content/uploads/2024/01/depoimento-victoria-cabeda.png",
+      "bytes": 1653,
+      "content_type": "image/png"
+    },
+    {
+      "url": "https://hufflife.com.br/wp-content/uploads/2024/01/depoimento-ruthiele-medeiros.png",
+      "depth": 0,
+      "sources": [
+        "sitemap:https://hufflife.com.br/page-sitemap.xml"
+      ],
+      "status": "non_html",
+      "http_status": 200,
+      "final_url": "https://hufflife.com.br/wp-content/uploads/2024/01/depoimento-ruthiele-medeiros.png",
+      "bytes": 8448,
+      "content_type": "image/png"
+    },
+    {
+      "url": "https://hufflife.com.br/wp-content/uploads/2024/01/depoimento-aline-haggstrom.png",
+      "depth": 0,
+      "sources": [
+        "sitemap:https://hufflife.com.br/page-sitemap.xml"
+      ],
+      "status": "non_html",
+      "http_status": 200,
+      "final_url": "https://hufflife.com.br/wp-content/uploads/2024/01/depoimento-aline-haggstrom.png",
+      "bytes": 8778,
+      "content_type": "image/png"
+    },
+    {
+      "url": "https://hufflife.com.br/wp-content/uploads/2024/01/depoimento-fabiana-oliveira.png",
+      "depth": 0,
+      "sources": [
+        "sitemap:https://hufflife.com.br/page-sitemap.xml"
+      ],
+      "status": "non_html",
+      "http_status": 200,
+      "final_url": "https://hufflife.com.br/wp-content/uploads/2024/01/depoimento-fabiana-oliveira.png",
+      "bytes": 7457,
+      "content_type": "image/png"
+    },
+    {
+      "url": "https://hufflife.com.br/wp-content/uploads/2024/01/depoimento-monica-t.png",
+      "depth": 0,
+      "sources": [
+        "sitemap:https://hufflife.com.br/page-sitemap.xml"
+      ],
+      "status": "non_html",
+      "http_status": 200,
+      "final_url": "https://hufflife.com.br/wp-content/uploads/2024/01/depoimento-monica-t.png",
+      "bytes": 7634,
+      "content_type": "image/png"
+    },
+    {
+      "url": "https://hufflife.com.br/wp-content/uploads/2024/01/depoimento-negrinha-borba.png",
+      "depth": 0,
+      "sources": [
+        "sitemap:https://hufflife.com.br/page-sitemap.xml"
+      ],
+      "status": "non_html",
+      "http_status": 200,
+      "final_url": "https://hufflife.com.br/wp-content/uploads/2024/01/depoimento-negrinha-borba.png",
+      "bytes": 7993,
+      "content_type": "image/png"
+    },
+    {
+      "url": "https://hufflife.com.br/wp-content/uploads/2024/01/depoimento-fabia-veleda.png",
+      "depth": 0,
+      "sources": [
+        "sitemap:https://hufflife.com.br/page-sitemap.xml"
+      ],
+      "status": "non_html",
+      "http_status": 200,
+      "final_url": "https://hufflife.com.br/wp-content/uploads/2024/01/depoimento-fabia-veleda.png",
+      "bytes": 1299,
+      "content_type": "image/png"
+    },
+    {
+      "url": "https://hufflife.com.br/wp-content/uploads/2024/01/depoimento-gabriel-krum.png",
+      "depth": 0,
+      "sources": [
+        "sitemap:https://hufflife.com.br/page-sitemap.xml"
+      ],
+      "status": "non_html",
+      "http_status": 200,
+      "final_url": "https://hufflife.com.br/wp-content/uploads/2024/01/depoimento-gabriel-krum.png",
+      "bytes": 1775,
+      "content_type": "image/png"
+    },
+    {
+      "url": "https://hufflife.com.br/wp-content/uploads/2024/01/depoimento-tania-oliveira-dos-santos.png",
+      "depth": 0,
+      "sources": [
+        "sitemap:https://hufflife.com.br/page-sitemap.xml"
+      ],
+      "status": "non_html",
+      "http_status": 200,
+      "final_url": "https://hufflife.com.br/wp-content/uploads/2024/01/depoimento-tania-oliveira-dos-santos.png",
+      "bytes": 1364,
+      "content_type": "image/png"
+    },
+    {
+      "url": "https://hufflife.com.br/wp-content/uploads/2024/01/depoimento-jaqueline-hemann.png",
+      "depth": 0,
+      "sources": [
+        "sitemap:https://hufflife.com.br/page-sitemap.xml"
+      ],
+      "status": "non_html",
+      "http_status": 200,
+      "final_url": "https://hufflife.com.br/wp-content/uploads/2024/01/depoimento-jaqueline-hemann.png",
+      "bytes": 1552,
+      "content_type": "image/png"
+    },
+    {
+      "url": "https://hufflife.com.br/wp-content/uploads/2024/01/depoimento-jessica-santos.png",
+      "depth": 0,
+      "sources": [
+        "sitemap:https://hufflife.com.br/page-sitemap.xml"
+      ],
+      "status": "non_html",
+      "http_status": 200,
+      "final_url": "https://hufflife.com.br/wp-content/uploads/2024/01/depoimento-jessica-santos.png",
+      "bytes": 7872,
+      "content_type": "image/png"
+    },
+    {
+      "url": "https://hufflife.com.br/wp-content/uploads/2024/01/depoimento-bruna.png",
+      "depth": 0,
+      "sources": [
+        "sitemap:https://hufflife.com.br/page-sitemap.xml"
+      ],
+      "status": "non_html",
+      "http_status": 200,
+      "final_url": "https://hufflife.com.br/wp-content/uploads/2024/01/depoimento-bruna.png",
+      "bytes": 7611,
+      "content_type": "image/png"
+    },
+    {
+      "url": "https://hufflife.com.br/wp-content/uploads/2024/01/fundo-formulario.png",
+      "depth": 0,
+      "sources": [
+        "sitemap:https://hufflife.com.br/page-sitemap.xml"
+      ],
+      "status": "non_html",
+      "http_status": 200,
+      "final_url": "https://hufflife.com.br/wp-content/uploads/2024/01/fundo-formulario.png",
+      "bytes": 66567,
+      "content_type": "image/png"
+    },
+    {
+      "url": "https://hufflife.com.br/wp-content/uploads/2024/01/huff-life-canoas-rs.png",
+      "depth": 0,
+      "sources": [
+        "sitemap:https://hufflife.com.br/page-sitemap.xml"
+      ],
+      "status": "non_html",
+      "http_status": 200,
+      "final_url": "https://hufflife.com.br/wp-content/uploads/2024/01/huff-life-canoas-rs.png",
+      "bytes": 315193,
+      "content_type": "image/png"
+    },
+    {
+      "url": "https://hufflife.com.br/wp-content/uploads/2024/01/huff-life-barra-shopping-sul-porto-alegre-rs.png",
+      "depth": 0,
+      "sources": [
+        "sitemap:https://hufflife.com.br/page-sitemap.xml"
+      ],
+      "status": "non_html",
+      "http_status": 200,
+      "final_url": "https://hufflife.com.br/wp-content/uploads/2024/01/huff-life-barra-shopping-sul-porto-alegre-rs.png",
+      "bytes": 332439,
+      "content_type": "image/png"
+    },
+    {
+      "url": "https://hufflife.com.br/wp-content/uploads/2025/12/huff-life-centro-sao-leopoldo-rs.jpg",
+      "depth": 0,
+      "sources": [
+        "sitemap:https://hufflife.com.br/page-sitemap.xml"
+      ],
+      "status": "non_html",
+      "http_status": 200,
+      "final_url": "https://hufflife.com.br/wp-content/uploads/2025/12/huff-life-centro-sao-leopoldo-rs.jpg",
+      "bytes": 92835,
+      "content_type": "image/jpeg"
+    },
+    {
+      "url": "https://hufflife.com.br/wp-content/uploads/2024/02/huff-life-passo-da-areia-porto-alegre.jpeg",
+      "depth": 0,
+      "sources": [
+        "sitemap:https://hufflife.com.br/page-sitemap.xml"
+      ],
+      "status": "non_html",
+      "http_status": 200,
+      "final_url": "https://hufflife.com.br/wp-content/uploads/2024/02/huff-life-passo-da-areia-porto-alegre.jpeg",
+      "bytes": 89847,
+      "content_type": "image/jpeg"
+    },
+    {
+      "url": "https://hufflife.com.br/wp-content/uploads/2024/07/huff-life-rio-branco-novo-hamburgo.jpg",
+      "depth": 0,
+      "sources": [
+        "sitemap:https://hufflife.com.br/page-sitemap.xml"
+      ],
+      "status": "non_html",
+      "http_status": 200,
+      "final_url": "https://hufflife.com.br/wp-content/uploads/2024/07/huff-life-rio-branco-novo-hamburgo.jpg",
+      "bytes": 66895,
+      "content_type": "image/jpeg"
+    },
+    {
+      "url": "https://hufflife.com.br/wp-content/uploads/2025/08/huff-life-centro-viamao1.jpg",
+      "depth": 0,
+      "sources": [
+        "sitemap:https://hufflife.com.br/page-sitemap.xml"
+      ],
+      "status": "non_html",
+      "http_status": 200,
+      "final_url": "https://hufflife.com.br/wp-content/uploads/2025/08/huff-life-centro-viamao1.jpg",
+      "bytes": 91615,
+      "content_type": "image/jpeg"
+    },
+    {
+      "url": "https://hufflife.com.br/wp-content/uploads/2024/11/huff-life-centro-gravatai.jpg",
+      "depth": 0,
+      "sources": [
+        "sitemap:https://hufflife.com.br/page-sitemap.xml"
+      ],
+      "status": "non_html",
+      "http_status": 200,
+      "final_url": "https://hufflife.com.br/wp-content/uploads/2024/11/huff-life-centro-gravatai.jpg",
+      "bytes": 62885,
+      "content_type": "image/jpeg"
+    },
+    {
+      "url": "https://hufflife.com.br/wp-content/uploads/2025/05/huff-life-teresopolis-poa.jpg",
+      "depth": 0,
+      "sources": [
+        "sitemap:https://hufflife.com.br/page-sitemap.xml"
+      ],
+      "status": "non_html",
+      "http_status": 200,
+      "final_url": "https://hufflife.com.br/wp-content/uploads/2025/05/huff-life-teresopolis-poa.jpg",
+      "bytes": 73045,
+      "content_type": "image/jpeg"
+    },
+    {
+      "url": "https://hufflife.com.br/wp-content/uploads/2025/08/huff-life-centro-caxias-do-sul1.jpg",
+      "depth": 0,
+      "sources": [
+        "sitemap:https://hufflife.com.br/page-sitemap.xml"
+      ],
+      "status": "non_html",
+      "http_status": 200,
+      "final_url": "https://hufflife.com.br/wp-content/uploads/2025/08/huff-life-centro-caxias-do-sul1.jpg",
+      "bytes": 86797,
+      "content_type": "image/jpeg"
+    },
+    {
+      "url": "https://hufflife.com.br/wp-content/uploads/2025/09/huff-life-cidade-industrial-curitiba.jpg",
+      "depth": 0,
+      "sources": [
+        "sitemap:https://hufflife.com.br/page-sitemap.xml"
+      ],
+      "status": "non_html",
+      "http_status": 200,
+      "final_url": "https://hufflife.com.br/wp-content/uploads/2025/09/huff-life-cidade-industrial-curitiba.jpg",
+      "bytes": 72747,
+      "content_type": "image/jpeg"
+    },
+    {
+      "url": "https://hufflife.com.br/wp-content/uploads/2026/04/huff-life-capao-raso-curitiba.jpg",
+      "depth": 0,
+      "sources": [
+        "sitemap:https://hufflife.com.br/page-sitemap.xml"
+      ],
+      "status": "non_html",
+      "http_status": 200,
+      "final_url": "https://hufflife.com.br/wp-content/uploads/2026/04/huff-life-capao-raso-curitiba.jpg",
+      "bytes": 78943,
+      "content_type": "image/jpeg"
+    },
+    {
+      "url": "https://hufflife.com.br/wp-content/uploads/2026/04/huff-life-batel-curitiba.jpg",
+      "depth": 0,
+      "sources": [
+        "sitemap:https://hufflife.com.br/page-sitemap.xml"
+      ],
+      "status": "non_html",
+      "http_status": 200,
+      "final_url": "https://hufflife.com.br/wp-content/uploads/2026/04/huff-life-batel-curitiba.jpg",
+      "bytes": 60649,
+      "content_type": "image/jpeg"
+    },
+    {
+      "url": "https://hufflife.com.br/wp-content/uploads/2025/09/huff-life-centro-florianopolis.jpg",
+      "depth": 0,
+      "sources": [
+        "sitemap:https://hufflife.com.br/page-sitemap.xml"
+      ],
+      "status": "non_html",
+      "http_status": 200,
+      "final_url": "https://hufflife.com.br/wp-content/uploads/2025/09/huff-life-centro-florianopolis.jpg",
+      "bytes": 96776,
+      "content_type": "image/jpeg"
+    },
+    {
+      "url": "https://hufflife.com.br/wp-content/uploads/2025/11/huff-life-perdizes-sao-paulo.jpg",
+      "depth": 0,
+      "sources": [
+        "sitemap:https://hufflife.com.br/page-sitemap.xml"
+      ],
+      "status": "non_html",
+      "http_status": 200,
+      "final_url": "https://hufflife.com.br/wp-content/uploads/2025/11/huff-life-perdizes-sao-paulo.jpg",
+      "bytes": 74458,
+      "content_type": "image/jpeg"
+    },
+    {
+      "url": "https://hufflife.com.br/wp-content/uploads/2026/04/huff-life-barra-da-tijuca-rio-de-janeiro.jpg",
+      "depth": 0,
+      "sources": [
+        "sitemap:https://hufflife.com.br/page-sitemap.xml"
+      ],
+      "status": "non_html",
+      "http_status": 200,
+      "final_url": "https://hufflife.com.br/wp-content/uploads/2026/04/huff-life-barra-da-tijuca-rio-de-janeiro.jpg",
+      "bytes": 95753,
+      "content_type": "image/jpeg"
+    },
+    {
+      "url": "https://hufflife.com.br/wp-content/uploads/2026/04/huff-life-petropolis-rio-de-janeiro.jpg",
+      "depth": 0,
+      "sources": [
+        "sitemap:https://hufflife.com.br/page-sitemap.xml"
+      ],
+      "status": "non_html",
+      "http_status": 200,
+      "final_url": "https://hufflife.com.br/wp-content/uploads/2026/04/huff-life-petropolis-rio-de-janeiro.jpg",
+      "bytes": 52223,
+      "content_type": "image/jpeg"
+    },
+    {
+      "url": "https://hufflife.com.br/viamao-rs",
+      "depth": 0,
+      "sources": [
+        "sitemap:https://hufflife.com.br/page-sitemap.xml",
+        "https://hufflife.com.br/viamao-rs"
+      ],
+      "status": "visited",
+      "http_status": 200,
+      "final_url": "https://hufflife.com.br/viamao-rs",
+      "bytes": 235006,
+      "title": "Clínica de Estética e Emagrecimento em Viamão - RS - Huff Life",
+      "canonical": "https://hufflife.com.br/viamao-rs",
+      "possible_javascript_shell": false
+    },
+    {
+      "url": "https://hufflife.com.br/wp-content/uploads/2025/12/logo-huff-life.png",
+      "depth": 0,
+      "sources": [
+        "sitemap:https://hufflife.com.br/page-sitemap.xml"
+      ],
+      "status": "non_html",
+      "http_status": 200,
+      "final_url": "https://hufflife.com.br/wp-content/uploads/2025/12/logo-huff-life.png",
+      "bytes": 187716,
+      "content_type": "image/png"
+    },
+    {
+      "url": "https://hufflife.com.br/novo-hamburgo-rs",
+      "depth": 0,
+      "sources": [
+        "sitemap:https://hufflife.com.br/page-sitemap.xml",
+        "https://hufflife.com.br/novo-hamburgo-rs"
+      ],
+      "status": "visited",
+      "http_status": 200,
+      "final_url": "https://hufflife.com.br/novo-hamburgo-rs",
+      "bytes": 235415,
+      "title": "Clínica de Estética e Emagrecimento em Novo Hamburgo - RS - Huff Life",
+      "canonical": "https://hufflife.com.br/novo-hamburgo-rs",
+      "possible_javascript_shell": false
+    },
+    {
+      "url": "https://hufflife.com.br/porto-alegre-zona-norte/contatos",
+      "depth": 0,
+      "sources": [
+        "sitemap:https://hufflife.com.br/page-sitemap.xml",
+        "https://hufflife.com.br/porto-alegre-zona-norte/contatos"
+      ],
+      "status": "visited",
+      "http_status": 200,
+      "final_url": "https://hufflife.com.br/porto-alegre-zona-norte/contatos",
+      "bytes": 69494,
+      "title": "Contatos | Zona Norte em Porto Alegre - RS - Huff Life",
+      "canonical": "https://hufflife.com.br/porto-alegre-zona-norte/contatos",
+      "possible_javascript_shell": false
+    },
+    {
+      "url": "https://hufflife.com.br/porto-alegre-zona-norte",
+      "depth": 0,
+      "sources": [
+        "sitemap:https://hufflife.com.br/page-sitemap.xml",
+        "https://hufflife.com.br/porto-alegre-zona-norte/contatos",
+        "https://hufflife.com.br/porto-alegre-zona-norte"
+      ],
+      "status": "visited",
+      "http_status": 200,
+      "final_url": "https://hufflife.com.br/porto-alegre-zona-norte",
+      "bytes": 235921,
+      "title": "Clínica de Estética e Emagrecimento na Zona Norte em Porto Alegre - RS - Huff Life",
+      "canonical": "https://hufflife.com.br/porto-alegre-zona-norte",
+      "possible_javascript_shell": false
+    },
+    {
+      "url": "https://hufflife.com.br/porto-alegre-teresopolis",
+      "depth": 0,
+      "sources": [
+        "sitemap:https://hufflife.com.br/page-sitemap.xml",
+        "https://hufflife.com.br/porto-alegre-teresopolis"
+      ],
+      "status": "visited",
+      "http_status": 200,
+      "final_url": "https://hufflife.com.br/porto-alegre-teresopolis",
+      "bytes": 235949,
+      "title": "Clínica de Estética e Emagrecimento em Teresópolis - Porto Alegre - RS - Huff Life",
+      "canonical": "https://hufflife.com.br/porto-alegre-teresopolis",
+      "possible_javascript_shell": false
+    },
+    {
+      "url": "https://hufflife.com.br/poa-barra-shopping-sul/contatos",
+      "depth": 0,
+      "sources": [
+        "sitemap:https://hufflife.com.br/page-sitemap.xml",
+        "https://hufflife.com.br/poa-barra-shopping-sul/contatos"
+      ],
+      "status": "visited",
+      "http_status": 200,
+      "final_url": "https://hufflife.com.br/poa-barra-shopping-sul/contatos",
+      "bytes": 68348,
+      "title": "Contatos | Zona Sul em Porto Alegre - RS - Huff Life",
+      "canonical": "https://hufflife.com.br/poa-barra-shopping-sul/contatos",
+      "possible_javascript_shell": false
+    },
+    {
+      "url": "https://hufflife.com.br/canoas-rs/contatos",
+      "depth": 0,
+      "sources": [
+        "sitemap:https://hufflife.com.br/page-sitemap.xml",
+        "https://hufflife.com.br/canoas-rs/contatos"
+      ],
+      "status": "visited",
+      "http_status": 200,
+      "final_url": "https://hufflife.com.br/canoas-rs/contatos",
+      "bytes": 69075,
+      "title": "Contatos | Canoas - RS - Huff Life",
+      "canonical": "https://hufflife.com.br/canoas-rs/contatos",
+      "possible_javascript_shell": false
+    },
+    {
+      "url": "https://hufflife.com.br/poa-barra-shopping-sul",
+      "depth": 0,
+      "sources": [
+        "sitemap:https://hufflife.com.br/page-sitemap.xml",
+        "https://hufflife.com.br/poa-barra-shopping-sul/contatos",
+        "https://hufflife.com.br/poa-barra-shopping-sul"
+      ],
+      "status": "visited",
+      "http_status": 200,
+      "final_url": "https://hufflife.com.br/poa-barra-shopping-sul",
+      "bytes": 235949,
+      "title": "Clínica de Estética e Emagrecimento na Zona Sul em Porto Alegre - RS - Huff Life",
+      "canonical": "https://hufflife.com.br/poa-barra-shopping-sul",
+      "possible_javascript_shell": false
+    },
+    {
+      "url": "https://hufflife.com.br/canoas-rs",
+      "depth": 0,
+      "sources": [
+        "sitemap:https://hufflife.com.br/page-sitemap.xml",
+        "https://hufflife.com.br/canoas-rs/contatos",
+        "https://hufflife.com.br/canoas-rs"
+      ],
+      "status": "visited",
+      "http_status": 200,
+      "final_url": "https://hufflife.com.br/canoas-rs",
+      "bytes": 234980,
+      "title": "Clínica de Estética e Emagrecimento em Canoas - RS - Huff Life",
+      "canonical": "https://hufflife.com.br/canoas-rs",
+      "possible_javascript_shell": false
+    },
+    {
+      "url": "https://hufflife.com.br/politica-de-privacidade",
+      "depth": 0,
+      "sources": [
+        "sitemap:https://hufflife.com.br/page-sitemap.xml",
+        "https://hufflife.com.br/",
+        "https://hufflife.com.br/viamao-rs",
+        "https://hufflife.com.br/novo-hamburgo-rs",
+        "https://hufflife.com.br/porto-alegre-zona-norte/contatos",
+        "https://hufflife.com.br/porto-alegre-zona-norte",
+        "https://hufflife.com.br/porto-alegre-teresopolis",
+        "https://hufflife.com.br/poa-barra-shopping-sul/contatos",
+        "https://hufflife.com.br/canoas-rs/contatos",
+        "https://hufflife.com.br/poa-barra-shopping-sul",
+        "https://hufflife.com.br/canoas-rs",
+        "https://hufflife.com.br/politica-de-privacidade",
+        "https://hufflife.com.br/atendimento-lgpd"
+      ],
+      "status": "visited",
+      "http_status": 200,
+      "final_url": "https://hufflife.com.br/politica-de-privacidade",
+      "bytes": 67444,
+      "title": "Política de Privacidade - Huff Life",
+      "canonical": "https://hufflife.com.br/politica-de-privacidade",
+      "possible_javascript_shell": false
+    },
+    {
+      "url": "https://hufflife.com.br/wp-content/uploads/2023/02/logo-280x166-1.png",
+      "depth": 0,
+      "sources": [
+        "sitemap:https://hufflife.com.br/page-sitemap.xml"
+      ],
+      "status": "non_html",
+      "http_status": 200,
+      "final_url": "https://hufflife.com.br/wp-content/uploads/2023/02/logo-280x166-1.png",
+      "bytes": 21585,
+      "content_type": "image/png"
+    },
+    {
+      "url": "https://hufflife.com.br/atendimento-lgpd",
+      "depth": 0,
+      "sources": [
+        "sitemap:https://hufflife.com.br/page-sitemap.xml",
+        "https://hufflife.com.br/",
+        "https://hufflife.com.br/viamao-rs",
+        "https://hufflife.com.br/novo-hamburgo-rs",
+        "https://hufflife.com.br/porto-alegre-zona-norte/contatos",
+        "https://hufflife.com.br/porto-alegre-zona-norte",
+        "https://hufflife.com.br/porto-alegre-teresopolis",
+        "https://hufflife.com.br/poa-barra-shopping-sul/contatos",
+        "https://hufflife.com.br/canoas-rs/contatos",
+        "https://hufflife.com.br/poa-barra-shopping-sul",
+        "https://hufflife.com.br/canoas-rs",
+        "https://hufflife.com.br/politica-de-privacidade",
+        "https://hufflife.com.br/atendimento-lgpd"
+      ],
+      "status": "visited",
+      "http_status": 200,
+      "final_url": "https://hufflife.com.br/atendimento-lgpd",
+      "bytes": 60898,
+      "title": "Atendimento LGPD - Huff Life",
+      "canonical": "https://hufflife.com.br/atendimento-lgpd",
+      "possible_javascript_shell": false
+    }
+  ]
+}

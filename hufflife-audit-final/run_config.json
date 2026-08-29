@@ -1,0 +1,20 @@
+{
+  "started_at": "2026-08-27T20:30:43.674609+00:00",
+  "start_url": "https://hufflife.com.br/",
+  "root_host": "hufflife.com.br",
+  "max_pages": 50,
+  "max_depth": 6,
+  "delay_seconds": 1.0,
+  "timeout_seconds": 8,
+  "max_page_bytes": 5000000,
+  "max_asset_bytes": 5000000,
+  "max_assets": 150,
+  "max_css_bytes": 2000000,
+  "download_assets": false,
+  "save_html": true,
+  "include_subdomains": false,
+  "ignore_robots": false,
+  "allow_private_hosts": false,
+  "robots_state": "loaded",
+  "robots_reason": "loaded 5 lines"
+}

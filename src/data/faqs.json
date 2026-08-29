@@ -1,0 +1,32 @@
+[
+  {
+    "question": "A avaliação inicial na Huff Life é realmente gratuita?",
+    "answer": "Sim, 100% gratuita e sem compromisso! Durante a consulta, nossa biomédica especialista avalia sua estrutura facial e corporal, analisa suas expectativas e traça um protocolo personalizado com o orçamento transparente.",
+    "category": "geral"
+  },
+  {
+    "question": "Como funciona a garantia de retoque na Toxina Botulínica (Botox)?",
+    "answer": "Na Huff Life, a Toxina Botulínica em 3 regiões (R$ 549,90) inclui a consulta de retorno e retoque em 15 dias sem custo adicional, além de utilizarmos as dosagens ideais sem limite rígido de unidades para o seu rosto.",
+    "category": "procedimentos"
+  },
+  {
+    "question": "Os procedimentos estéticos são dolorosos?",
+    "answer": "Não! Prezamos pelo conforto total de nossas clientes. Utilizamos anestésicos tópicos hospitalares de alta eficácia, cânulas de ponta atraumática e, quando necessário, anestesia confortável para que você não sinta incômodos.",
+    "category": "seguranca"
+  },
+  {
+    "question": "Por que a Huff Life tem o menor preço do Brasil?",
+    "answer": "Trabalhamos com alto volume em rede com 20 clínicas próprias pelo Brasil. Isso nos permite negociar diretamente com os maiores fabricantes globais de ácido hialurônico, toxinas e bioestimuladores regulamentados pela ANVISA, repassando a economia diretamente para você.",
+    "category": "precos"
+  },
+  {
+    "question": "Quais as formas de pagamento aceitas?",
+    "answer": "Aceitamos PIX, dinheiro e cartões de crédito em até 12x. Também disponibilizamos combos promocionais com condições facilitadas para pacotes completos.",
+    "category": "pagamento"
+  },
+  {
+    "question": "Quanto tempo dura o efeito do preenchimento e do bioestimulador?",
+    "answer": "O preenchimento com ácido hialurônico dura em média de 8 a 14 meses. Já os bioestimuladores de colágeno têm durabilidade de 18 a 24 meses, gerando um efeito de rejuvenescimento contínuo e natural.",
+    "category": "durabilidade"
+  }
+]

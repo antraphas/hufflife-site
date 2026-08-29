@@ -1,0 +1,122 @@
+[
+  {
+    "id": "test-1",
+    "name": "Victoria Cabeda",
+    "image": "/assets/depoimento-victoria-cabeda.png",
+    "rating": 5,
+    "location": "Porto Alegre - RS",
+    "treatment": "Toxina Botulínica 3 Regiões",
+    "quote": "Coisa mais linda essa unidade! Escolhi a clínica para renovar o meu botox, por causa do menor preço e voltei ainda mais satisfeita pelo ambiente LINDO, além do resultado que amo!",
+    "verified": true
+  },
+  {
+    "id": "test-2",
+    "name": "Ruthiele Medeiros",
+    "image": "/assets/depoimento-ruthiele-medeiros.png",
+    "rating": 5,
+    "location": "Canoas - RS",
+    "treatment": "Preenchimento Labial",
+    "quote": "Atendimento maravilhoso do início ao fim. Pessoal muito atencioso e as doutoras são ótimas! Com certeza, voltarei ☺️",
+    "verified": true
+  },
+  {
+    "id": "test-3",
+    "name": "Aline Häggström",
+    "image": "/assets/depoimento-aline-haggstrom.png",
+    "rating": 5,
+    "location": "Porto Alegre - RS",
+    "treatment": "Harmonização Labial",
+    "quote": "Comecei fazendo meu primeiro tão sonhado ml, AMEI TANTO, que já fiz o segundo, e já estou com o terceiro agendado!!!! AMO!",
+    "verified": true
+  },
+  {
+    "id": "test-4",
+    "name": "Fabiana Oliveira",
+    "image": "/assets/depoimento-fabiana-oliveira.png",
+    "rating": 5,
+    "location": "Novo Hamburgo - RS",
+    "treatment": "Harmonização Facial & Botox",
+    "quote": "Sempre fui muito bem atendida tanto pelas recepcionistas, principalmente pela Flávinha que sempre demonstra boa vontade e simpatia. Sem falar na Dra. Carla que é excelente profissional além de muito simpática e atenciosa. Estou muito satisfeita.",
+    "verified": true
+  },
+  {
+    "id": "test-5",
+    "name": "Monica T.",
+    "image": "/assets/depoimento-monica-t.png",
+    "rating": 5,
+    "location": "Curitiba - PR",
+    "treatment": "Bioestimulador & Preenchimento",
+    "quote": "Lugar muito bonito e aconchegante!! O bom atendimento já começa pelo WhatsApp, esclarecem as dúvidas, respondem rápido... Na recepção, além de ser muito bem tratada o atendimento foi super rápido, ótimas profissionais, cuidadosas. Pós procedimento sem dor, sem roxos. Indico demais essa clínica!!! Estão de parabéns.",
+    "verified": true
+  },
+  {
+    "id": "test-6",
+    "name": "Fabia Veleda",
+    "image": "/assets/depoimento-fabia-veleda.png",
+    "rating": 5,
+    "location": "Porto Alegre - RS",
+    "treatment": "Ultr@former 3 & Botox",
+    "quote": "Experiência maravilhosa do início ao fim. O atendimento impecável das gurias da recepção desde o primeiro momento pelo WhatsApp. Fiquei super confiante e confortável com essa clínica. Então finalmente o procedimento com a dra Cláudia. Maravilhosa!!! Todas lá são muito receptivas e só isso já é um carinho na alma e que levanta qualquer autoestima. No retorno fiquei muito satisfeita. Tô amando o meu resultado. De verdade! 😍",
+    "verified": true
+  },
+  {
+    "id": "test-7",
+    "name": "Gabriel Krum",
+    "image": "/assets/depoimento-gabriel-krum.png",
+    "rating": 5,
+    "location": "São Paulo - SP",
+    "treatment": "Preenchimento Mandibular Masculino",
+    "quote": "A HuffLife é simplesmente incrível! O pessoal lá é super delicado e cuidadoso durante os procedimentos. Eu fui lá para um tratamento e me senti muito bem cuidado. Eles realmente entendem do assunto e te fazem sentir confortável o tempo todo. Além disso, a recepção é muito acolhedora, eles te oferecem café e outras coisinhas legais enquanto você espera. É um lugar onde você se sente mimado de verdade! Recomendo muito a HuffLife.",
+    "verified": true
+  },
+  {
+    "id": "test-8",
+    "name": "Tania Oliveira dos Santos",
+    "image": "/assets/depoimento-tania-oliveira.png",
+    "rating": 5,
+    "location": "Caxias do Sul - RS",
+    "treatment": "Combo Cuidado Especial",
+    "quote": "Boa noite, amei o atendimento, tratamento feito por mim com ótimo resultado, e já estou retornando para poder fazer outro procedimento que com certeza ficarei satisfeita. Ótimo ambiente e equipe muito bem treinada. Amei tudo! 😘",
+    "verified": true
+  },
+  {
+    "id": "test-9",
+    "name": "Jessica Santos",
+    "image": "/assets/depoimento-jessica-santos.png",
+    "rating": 5,
+    "location": "São Leopoldo - RS",
+    "treatment": "Preenchimento & Botox",
+    "quote": "Lugar maravilhoso, atendeu todas as minhas expectativas. As profissionais que me atenderam foram extremamente cuidadosas, sanando todas minhas dúvidas. Saí com minha autoestima elevada. Sou suspeita em falar, pois já é meu terceiro procedimento. Huff Life tem meu coração.",
+    "verified": true
+  },
+  {
+    "id": "test-10",
+    "name": "Bruna Emanoeli Siqueira",
+    "image": "/assets/depoimento-bruna-siqueira.png",
+    "rating": 5,
+    "location": "Florianópolis - SC",
+    "treatment": "Harmonização Facial",
+    "quote": "Minha experiência foi simplesmente maravilhosa a começar pelo atendimento das meninas da recepção até às biomédicas, gosto muito da clínica e recomendo a todos!",
+    "verified": true
+  },
+  {
+    "id": "test-11",
+    "name": "Jaqueline Hemann",
+    "image": "/assets/depoimento-jaqueline-hemann.png",
+    "rating": 5,
+    "location": "Viamão - RS",
+    "treatment": "Preenchimento Labial 1ml",
+    "quote": "Super indico clínica equipe maravilhosa estou me sentindo uma nova mulher amei a experiência e não paramos por aqui, bora ficar mais lindas mulherada! 😍",
+    "verified": true
+  },
+  {
+    "id": "test-12",
+    "name": "Negrinha Borba Harter",
+    "image": "/assets/depoimento-negrinha-borba.png",
+    "rating": 5,
+    "location": "Porto Alegre - RS",
+    "treatment": "Harmonização Completa",
+    "quote": "Pra mim foi maravilhoso desde que entrei na clínica, o atendimento na recepção foi maravilhoso, me senti Especial! As meninas são adoráveis, me deixando confiante e segura do procedimento. Entrei de um jeito e saí de lá com a autoestima lá em cima!",
+    "verified": true
+  }
+]

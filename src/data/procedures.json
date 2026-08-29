@@ -1,0 +1,307 @@
+[
+  {
+    "id": "botox-3-regioes",
+    "title": "Toxina Botulínica Completa",
+    "subtitle": "Aplicação em 3 regiões com Retoque Incluso",
+    "category": "rejuvenescimento",
+    "badge": "Mais Pedido 🥇",
+    "price": "R$ 549,90",
+    "originalPrice": "R$ 890,00",
+    "installments": "em até 12x no cartão",
+    "highlightText": "Menor preço do Brasil 🇧🇷 • Retoque Incluso + Sem limite de UI",
+    "image": "/assets/proc-toxina-botulinica.jpg",
+    "description": "Tratamento consagrado para prevenção e suavização de rugas dinâmicas. Na Huff Life você conta com avaliação minuciosa, retoque de 15 dias já incluso no valor e aplicação sem economia de unidades.",
+    "indications": [
+      "Linhas de expressão na testa e glabela",
+      "Pés de galinha ao redor dos olhos",
+      "Prevenção de rugas estáticas profundas",
+      "Efeito lifting suave no olhar"
+    ],
+    "benefits": [
+      "Retoque incluso após 15 dias",
+      "Sem limite de UI por região",
+      "Aparência descansada e natural",
+      "Procedimento rápido sem cortes"
+    ],
+    "duration": "30 minutos",
+    "anesthesia": "Anestésico tópico de alta potência",
+    "resultsTimeline": "Início em 3 a 5 dias, pico aos 14 dias",
+    "popular": true
+  },
+  {
+    "id": "preenchimento-labial-facial",
+    "title": "Preenchimento com Ácido Hialurônico (1ml)",
+    "subtitle": "Labial, Mento, Malar, Mandíbula, Olheiras ou Bigode Chinês",
+    "category": "facial",
+    "badge": "Queridinho ✨",
+    "price": "R$ 499,90",
+    "originalPrice": "R$ 790,00",
+    "installments": "em até 12x no cartão",
+    "highlightText": "Menor preço do Brasil 🇧🇷 • Ácido Hialurônico de Primeira Linha",
+    "image": "/assets/proc-preenchimento-labial-facial.jpg",
+    "description": "Proporcione contorno, volume e hidratação profunda aos lábios ou contornos faciais com alta biocompatibilidade e naturalidade.",
+    "indications": [
+      "Lábios finos ou com perda de contorno",
+      "Sulco nasogeniano (bigode chinês)",
+      "Queixo retraído (mento)",
+      "Definição do contorno mandibular e malar"
+    ],
+    "benefits": [
+      "Resultado imediato e natural",
+      "Substância 100% reabsorvível e segura",
+      "Alta hidratação tecidual",
+      "Durabilidade de 8 a 14 meses"
+    ],
+    "duration": "40 minutos",
+    "anesthesia": "Anestésico local / tópico",
+    "resultsTimeline": "Resultado visível na hora, final aos 7 dias",
+    "popular": true
+  },
+  {
+    "id": "harmonizacao-total-face",
+    "title": "Harmonização Total da Face (4ml)",
+    "subtitle": "Protocolo Completo de Estruturação e Proporção Facial",
+    "category": "facial",
+    "badge": "Transformação Total 💎",
+    "price": "R$ 1.999,90",
+    "originalPrice": "R$ 3.200,00",
+    "installments": "em até 12x no cartão",
+    "highlightText": "Menor preço do Brasil 🇧🇷 • 4 seringas personalizadas",
+    "image": "/assets/proc-harmonizacao-total.jpg",
+    "description": "Plano integral de harmonização facial com 4ml de ácido hialurônico. Restaura ângulos, melhora proporções áureas e devolve o suporte aos tecidos faciais.",
+    "indications": [
+      "Rosto com perda de definição",
+      "Assimetrias faciais",
+      "Desejo de perfil harmônico e fotogênico",
+      "Rejuvenescimento tridimensional"
+    ],
+    "benefits": [
+      "Equilíbrio e ângulos marcantes",
+      "Planejamento por especialista",
+      "Grande economia por ml",
+      "Efeito lifting sem cirurgia"
+    ],
+    "duration": "60 minutos",
+    "anesthesia": "Anestesia local confortável",
+    "resultsTimeline": "Efeito imediato de refinamento",
+    "popular": true
+  },
+  {
+    "id": "ultraformer-3",
+    "title": "Ultr@former III — Lifting Não Invasivo",
+    "subtitle": "Até 250 Disparos de Ultrassom Micro e Macrofocado",
+    "category": "rejuvenescimento",
+    "badge": "Promoção Bombástica ⚡",
+    "price": "R$ 599,90",
+    "originalPrice": "R$ 1.100,00",
+    "installments": "em até 12x no cartão",
+    "highlightText": "Menor preço do Brasil 🇧🇷 • 1 região até 250 disparos",
+    "image": "/assets/proc-ultraformer3.jpg",
+    "description": "A tecnologia padrão-ouro no mundo para estímulo profundo de colágeno, ancoragem muscular e queima de papada sem repouso.",
+    "indications": [
+      "Flacidez facial, pescoço e papada",
+      "Perda de firmeza nas bochechas",
+      "Contorno mandibular indefinido",
+      "Prevenção de envelhecimento"
+    ],
+    "benefits": [
+      "Lifting natural sem cortes",
+      "Não afasta da rotina",
+      "Estimula colágeno por até 6 meses",
+      "Tecnologia original certificada"
+    ],
+    "duration": "45 minutos",
+    "anesthesia": "Gel de condução / Confortável",
+    "resultsTimeline": "Efeito imediato de 20%, ápice aos 90 dias",
+    "popular": true
+  },
+  {
+    "id": "combo-cuidado-especial",
+    "title": "Combo Cuidado Especial 4 em 1",
+    "subtitle": "Revitalização Completa: O Mais Vendido do Mês",
+    "category": "combos",
+    "badge": "SUPER PROMO DO MÊS 🔥",
+    "price": "R$ 998,00",
+    "originalPrice": "R$ 1.650,00",
+    "installments": "em até 12x no cartão",
+    "highlightText": "Menor preço do Brasil 🇧🇷 • Economize mais de R$ 650",
+    "image": "/assets/combo-cuidado-especial.png",
+    "description": "O pacote definitivo de autocuidado que reúne 4 procedimentos essenciais para renovar, hidratar, firmar e proteger sua pele.",
+    "indications": [
+      "Renovação facial completa",
+      "Preparação para eventos e momentos especiais",
+      "Autocuidado premium"
+    ],
+    "benefits": [
+      "4 tratamentos sinérgicos pelo menor valor",
+      "Pele luminosa e descansada",
+      "Atendimento VIP biomédico"
+    ],
+    "duration": "60 minutos",
+    "anesthesia": "Inclusa e indolor",
+    "resultsTimeline": "Glow instantâneo e duradouro",
+    "popular": true
+  },
+  {
+    "id": "combo-botox-bioestimulador",
+    "title": "Combo Botox + Bioestimulador de Colágeno",
+    "subtitle": "Tratamento Especial para Firmeza e Rugas",
+    "category": "combos",
+    "badge": "Duo Juventude 🌟",
+    "price": "R$ 1.559,90",
+    "originalPrice": "R$ 2.400,00",
+    "installments": "em até 12x no cartão",
+    "highlightText": "Menor preço do Brasil 🇧🇷 • Potência em Firmeza e Suavidade",
+    "image": "/assets/proc-botox-bioestimulador.jpg",
+    "description": "Associação sinérgica de botox completo com bioestimulador injetável para tratar rugas e reconstruir a densidade da derme.",
+    "indications": [
+      "Pele fina, com rugas e perda de firmeza",
+      "Linhas no terço superior e flacidez",
+      "Rejuvenescimento duradouro"
+    ],
+    "benefits": [
+      "Ação dupla: antirrugas + colágeno",
+      "Aumento da espessura dérmica",
+      "Glow saudável na pele"
+    ],
+    "duration": "50 minutos",
+    "anesthesia": "Anestésico local de alta eficácia",
+    "resultsTimeline": "Botox em 14 dias + Colágeno progressivo",
+    "popular": true
+  },
+  {
+    "id": "bioestimulador-flacidez",
+    "title": "Bioestimulador de Colágeno (Facial ou Corporal)",
+    "subtitle": "Tratamento contra Flacidez e Perda de Firmeza",
+    "category": "rejuvenescimento",
+    "badge": "Colágeno Puro 🌿",
+    "price": "R$ 899,90",
+    "originalPrice": "R$ 1.400,00",
+    "installments": "em até 12x no cartão",
+    "highlightText": "Menor preço do Brasil 🇧🇷 • Produção celular natural",
+    "image": "/assets/proc-bioestimulador-flacidez.jpg",
+    "description": "Estimula os fibroblastos a produzirem até 66% mais colágeno natural na região aplicada com efeito lifting biológico.",
+    "indications": [
+      "Flacidez nas bochechas, pescoço e colo",
+      "Flacidez em braços, abdômen e glúteos",
+      "Textura de pele desvitalizada"
+    ],
+    "benefits": [
+      "Gera colágeno próprio do seu corpo",
+      "Resultado gradativo e elegante",
+      "Efeito lifting biológico"
+    ],
+    "duration": "40 minutos",
+    "anesthesia": "Anestésico tópico/local",
+    "resultsTimeline": "Visível em 30 dias até 18 meses",
+    "popular": false
+  },
+  {
+    "id": "bioestimulador-longa-duracao",
+    "title": "Bioestimulador de Longa Duração (2 Anos+)",
+    "subtitle": "Máxima Sustentação e Durabilidade Estendida",
+    "category": "rejuvenescimento",
+    "badge": "Efeito 24 Meses ⏳",
+    "price": "R$ 1.599,90",
+    "originalPrice": "R$ 2.600,00",
+    "installments": "em até 12x no cartão",
+    "highlightText": "Menor preço do Brasil 🇧🇷 • Duração por 2 anos ou mais",
+    "image": "/assets/proc-bioestimulador-longa-duracao.jpg",
+    "description": "Formulação de alta concentração para ancoragem profunda e durabilidade prolongada de até 2 anos contra o envelhecimento tecidual.",
+    "indications": [
+      "Flacidez acentuada",
+      "Manutenção duradoura da jovialidade",
+      "Pele com perda de volume estrutural"
+    ],
+    "benefits": [
+      "Até 24 meses de ação bioestimuladora",
+      "Restauração de firmeza e contorno",
+      "Alta satisfação"
+    ],
+    "duration": "45 minutos",
+    "anesthesia": "Anestésico local com cânula",
+    "resultsTimeline": "Pico aos 3 meses, mantido por 2 anos",
+    "popular": false
+  },
+  {
+    "id": "bioestimulador-banco-colageno",
+    "title": "Bioestimulador Banco de Colágeno",
+    "subtitle": "Protocolo de Prevenção e Reserva de Firmeza",
+    "category": "rejuvenescimento",
+    "badge": "Prevenção Inteligente 🛡️",
+    "price": "R$ 1.199,90",
+    "originalPrice": "R$ 1.800,00",
+    "installments": "em até 12x no cartão",
+    "highlightText": "Menor preço do Brasil 🇧🇷 • Criação de reserva dérmica",
+    "image": "/assets/proc-bioestimulador-banco-colageno.jpg",
+    "description": "Protocolo para armazenar colágeno antes da perda natural anual, mantendo a firmeza da juventude por muito mais tempo.",
+    "indications": [
+      "Primeiros sinais de linhas",
+      "Prevenção inteligente a partir dos 25 anos",
+      "Recuperação pós-estresse dérmico"
+    ],
+    "benefits": [
+      "Estabiliza a matriz dérmica",
+      "Impede a queda prematura",
+      "Estimula hidratação celular"
+    ],
+    "duration": "40 minutos",
+    "anesthesia": "Anestésico tópico",
+    "resultsTimeline": "Progressivo em 60 a 90 dias",
+    "popular": false
+  },
+  {
+    "id": "criolipolise-plus",
+    "title": "Criolipólise Plus — Congele e Elimine Gordura",
+    "subtitle": "Destruição de Células Adiposas por Resfriamento",
+    "category": "corporal",
+    "badge": "Gordura Zero ❄️",
+    "price": "R$ 399,90",
+    "originalPrice": "R$ 690,00",
+    "installments": "em até 12x no cartão",
+    "highlightText": "Menor preço do Brasil 🇧🇷 • Redução de até 30% da gordura local",
+    "image": "/assets/proc-criolipolise.jpg",
+    "description": "Congela as células de gordura na temperatura ideal de apoptose, eliminando-as pelo sistema linfático sem cirurgia.",
+    "indications": [
+      "Gordura no abdômen, flancos e braços",
+      "Pochete e gordura do sutiã",
+      "Remodelação corporal"
+    ],
+    "benefits": [
+      "Eliminação definitiva das células tratadas",
+      "Seguro com manta certificada",
+      "Sem cortes nem repouso"
+    ],
+    "duration": "50 minutos",
+    "anesthesia": "Não necessita",
+    "resultsTimeline": "Visível em 20 dias, final aos 60 dias",
+    "popular": false
+  },
+  {
+    "id": "enzimas-emagrecimento",
+    "title": "Enzimas Lipolíticas e Emagrecimento",
+    "subtitle": "Aplicação Localizada para Queima de Gordura",
+    "category": "corporal",
+    "badge": "Definição Corporal 🎯",
+    "price": "R$ 150,00",
+    "originalPrice": "R$ 280,00",
+    "installments": "por sessão",
+    "highlightText": "Menor preço do Brasil 🇧🇷 • Fórmulas personalizadas",
+    "image": "/assets/banner-02.png",
+    "description": "Mesoterapia avançada com ativos de alta pureza injetados pontualmente para quebrar gordura e combater retenção hídrica.",
+    "indications": [
+      "Papada, abdômen, flancos e coxas",
+      "Auxílio no emagrecimento saudável",
+      "Redução de medidas rápidas"
+    ],
+    "benefits": [
+      "Ação direta no depósito de gordura",
+      "Sessões rápidas e práticas",
+      "Acelera o metabolismo"
+    ],
+    "duration": "20 minutos",
+    "anesthesia": "Anestésico tópico",
+    "resultsTimeline": "Visível a partir da 3ª sessão",
+    "popular": false
+  }
+]

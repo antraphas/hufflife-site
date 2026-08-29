@@ -1,0 +1,102 @@
+[
+  {
+    "id": "ba-labial-1",
+    "title": "Preenchimento Labial — Natural Glow 1ml",
+    "subtitle": "São Leopoldo - RS",
+    "category": "labial",
+    "image": "/assets/resultado-labial-1.jpg",
+    "description": "Volume suave, arco do cupido desenhado e hidratação profunda sem efeito exagerado.",
+    "procedure": "Preenchimento Labial com Ácido Hialurônico 1ml",
+    "location": "São Leopoldo"
+  },
+  {
+    "id": "ba-labial-2",
+    "title": "Preenchimento Labial — Contorno e Projeção",
+    "subtitle": "Porto Alegre - Barra Shopping Sul",
+    "category": "labial",
+    "image": "/assets/resultado-labial-2.jpg",
+    "description": "Definição das bordas labiais e correção de assimetria do lábio superior.",
+    "procedure": "Preenchimento Labial 1ml",
+    "location": "Porto Alegre"
+  },
+  {
+    "id": "ba-labial-3",
+    "title": "Preenchimento Labial — Efeito Volume Russo Suave",
+    "subtitle": "Canoas - RS",
+    "category": "labial",
+    "image": "/assets/resultado-labial-3.jpg",
+    "description": "Estruturação labial preservando as proporções naturais da face.",
+    "procedure": "Preenchimento Labial 1ml",
+    "location": "Canoas"
+  },
+  {
+    "id": "ba-labial-4",
+    "title": "Preenchimento Labial — Jovialidade e Rejuvenescimento",
+    "subtitle": "Curitiba - Batel",
+    "category": "labial",
+    "image": "/assets/resultado-labial-4.jpg",
+    "description": "Restauração do volume perdido e suavização das linhas ao redor da boca.",
+    "procedure": "Preenchimento Labial 1ml",
+    "location": "Curitiba"
+  },
+  {
+    "id": "ba-labial-5",
+    "title": "Preenchimento Labial — Harmonia Perfeita",
+    "subtitle": "Novo Hamburgo - RS",
+    "category": "labial",
+    "image": "/assets/resultado-labial-5.jpg",
+    "description": "Realce elegante com produto de alta maleabilidade e toque ultra macio.",
+    "procedure": "Preenchimento Labial 1ml",
+    "location": "Novo Hamburgo"
+  },
+  {
+    "id": "ba-labial-6",
+    "title": "Preenchimento Labial — Escultura Labial",
+    "subtitle": "São Paulo - Perdizes",
+    "category": "labial",
+    "image": "/assets/resultado-labial-6.jpg",
+    "description": "Preenchimento anatômico com técnica micro-canular indolor.",
+    "procedure": "Preenchimento Labial 1ml",
+    "location": "São Paulo"
+  },
+  {
+    "id": "ba-bigode",
+    "title": "Preenchimento Bigode Chinês (Sulco Nasogeniano)",
+    "subtitle": "Unidade MEDPLEX - Porto Alegre",
+    "category": "bigode-chines",
+    "image": "/assets/antes-depois-bigode-chines.jpg",
+    "description": "Eliminação da sombra e cansaço ao redor do nariz e cantos da boca.",
+    "procedure": "Preenchimento com Ácido Hialurônico",
+    "location": "Porto Alegre"
+  },
+  {
+    "id": "ba-mento",
+    "title": "Preenchimento de Mento (Queixo)",
+    "subtitle": "Unidade Rio de Janeiro - Barra",
+    "category": "mento",
+    "image": "/assets/antes-depois-mento.jpg",
+    "description": "Projeção de queixo retraído para afinar o rosto e alongar a silhueta facial.",
+    "procedure": "Preenchimento de Mento 1ml",
+    "location": "Rio de Janeiro"
+  },
+  {
+    "id": "ba-mandibula",
+    "title": "Preenchimento Mandibular Masculino & Feminino",
+    "subtitle": "Unidade Florianópolis - Centro",
+    "category": "mandibula",
+    "image": "/assets/antes-depois-mandibula.jpg",
+    "description": "Definição de ângulo goníaco e separação nítida entre o rosto e o pescoço.",
+    "procedure": "Preenchimento Mandibular Estrutural",
+    "location": "Florianópolis"
+  },
+  {
+    "id": "ba-labial-mento",
+    "title": "Combo Mento + Lábios em Equilíbrio",
+    "subtitle": "Unidade Caxias do Sul - RS",
+    "category": "facial",
+    "image": "/assets/antes-depois-labial-mento.jpg",
+    "description": "Alinhamento do perfil com projeção de queixo combinada com volume labial.",
+    "procedure": "Harmonização Perfiloplastia 2ml",
+    "location": "Caxias do Sul"
+  }
+]
